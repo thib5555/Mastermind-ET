@@ -12,7 +12,7 @@ public class Verification {
         if (!ok) {
             echecs++;
         }
-        System.out.println((ok ? "OK    " : "ECHEC ") + nom + " -> " + obtenu
+        System.out.println((ok ? "OK...    " : "ECHEC ") + nom + " -> " + obtenu
                 + (ok ? "" : "  (attendu " + voulu + ")"));
     }
 
